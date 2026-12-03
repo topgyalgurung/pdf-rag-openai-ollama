@@ -1,0 +1,44 @@
+
+
+# Virtual environments (uv default is .venv)
+.venv/
+venv/
+env/
+
+# Environment variables & API keys
+.env
+.env.*
+!.env.example
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging & build artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Testing, linting & type-checking caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local vector databases and generated output
+chroma*/
+output_sample/
+
+# Supply your own PDF
+data/*.pdf
